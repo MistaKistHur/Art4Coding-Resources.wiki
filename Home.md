@@ -7,7 +7,8 @@ It is written in Html5, Css & Javascript & uses the Following
 Javascript Librarys: P5.js, Three.js, D3 & GSAP.
 
 It aims to provide resources and tutorials for Artist, Web Developers & Animation.  
-
+If you wish to Donate to this project you can do so buy using the Following Links
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N62IBAH)
 
 Draft
 
