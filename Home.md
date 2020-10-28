@@ -1,5 +1,14 @@
 Welcome to the Art4Coding-Resources wiki!
 
+Art4Coding is an OpenSource Project Started in October 2020.
+Anybody is welcome to help contribute to the project.
+
+It is written in Html5, Css & Javascript & uses the Following
+Javascript Librarys: P5.js, Three.js, D3 & GSAP.
+
+It aims to provide resources and tutorials for Artist, Web Developers & Animation.  
+
+
 Draft
 
 [Join Our DeviantArt Group to Chat & Collaborate](https://www.deviantart.com/coding-artists)
