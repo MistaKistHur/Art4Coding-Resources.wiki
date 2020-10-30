@@ -13,11 +13,11 @@ Javascript Librarys: P5.js, Three.js, D3 & GSAP.
 It aims to provide resources and tutorials for Artist, Web Developers & Animation.  
 If you wish to Donate to this project you can do so buy using the Following Links<br>
 
-<span>Support The Project on Kofi<span>
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N62IBAH)
-<span>Support The Project Via Bitcoin</span>
+<span>Support The Project on Kofi<span><br>
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/N4N62IBAH)<br>
+<span>Support The Project Via Bitcoin</span><br>
 
-<span>Support the Project Via Stripe</span>
+<span>Support the Project Via Stripe</span><br>
 
 Draft
 
